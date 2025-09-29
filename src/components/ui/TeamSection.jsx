@@ -21,22 +21,22 @@ const teamMembers = [
   },
   {
     name: "Phạm Ngọc Trinh",
-    role: "Machine learning",
+    role: "AI Researcher & Machine Learning Scientist",
     description:
-      "Chưa xác định",
+      "Chuyên môn sâu về LLMs , Năng lực nghiên cứu khoa học , Nền tảng thuật toán và tối ưu hóa",
     image:
       marcusRodriguezImg,
-    expertise: ["Chưa xác định"],
+    expertise: ["AI Researcher & Machine Learning Scientist"],
     color: "#0A84FF",
   },
   {
     name: "Nguyễn Xuân Tự ",
-    role: "Machine learning",
+    role: "Đội trưởng, AI Lead & MLOps Engineer.",
     description:
-      "Chưa xác định",
+      "Lĩnh vực chuyên môn kép (NLP & Computer Vision) , Kinh nghiệm triển khai (Deployment & MLOps) , Tối ưu hóa hiệu năng ",
     image:
       aishaPatelImg,
-    expertise: ["Chưa xác định"],
+    expertise: ["AI Lead & MLOps Engineer"],
     color: "#FF2D92",
   },
 ];
@@ -61,7 +61,7 @@ export default function TeamSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-[#00E5FF] to-[#FF2D92] font-['Orbitron']">
+          <h2 className="text-4xl md:text-5xl font-bold py-2 mb-6 text-transparent bg-clip-text bg-gradient-to-r from-[#00E5FF] to-[#FF2D92]">
             Gặp gỡ đội ngũ chuyên gia
           </h2>
           <p className="text-lg text-white/70 max-w-2xl mx-auto">
@@ -202,9 +202,6 @@ export default function TeamSection() {
           className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6"
         >
           {[
-            { number: "2+", label: "Năm kinh nghiệm tích lũy", color: "#00E5FF" },
-            { number: "100+", label: "Bài báo nghiên cứu đã công bố", color: "#FF2D92" },
-            { number: "25+", label: "Bằng sáng chế & đổi mới", color: "#FF3B30" },
           ].map((stat, i) => (
             <div
               key={i}

@@ -1,25 +1,30 @@
 import { motion } from 'framer-motion';
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { Play, Pause, Volume2, Maximize } from 'lucide-react';
 import { Button } from "@/components/ui/button";
-import { ImageWithFallback } from "@/components/figma/ImageWithFallback";
 
 export default function DemoSection() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [showAlert, setShowAlert] = useState(false);
+  const videoRef = useRef(null);
 
   const handlePlayDemo = () => {
-    setIsPlaying(!isPlaying);
+    const newPlayingState = !isPlaying;
+    setIsPlaying(newPlayingState);
 
-    if (!isPlaying) {
-      // Simulate detection after 3 seconds
-      setTimeout(() => {
-        setShowAlert(true);
-        // Hide alert after 3 seconds
-        setTimeout(() => setShowAlert(false), 3000);
-      }, 3000);
-    } else {
-      setShowAlert(false);
+    if (videoRef.current) {
+      if (newPlayingState) {
+        videoRef.current.play();
+        // Simulate detection after 3 seconds
+        setTimeout(() => {
+          setShowAlert(true);
+          // Hide alert after 3 seconds
+          setTimeout(() => setShowAlert(false), 3000);
+        }, 3000);
+      } else {
+        videoRef.current.pause();
+        setShowAlert(false);
+      }
     }
   };
 
@@ -70,10 +75,13 @@ export default function DemoSection() {
 
                   {/* Video Display */}
                   <div className="relative aspect-video bg-black rounded-xl overflow-hidden border border-[#00E5FF]/30">
-                    <ImageWithFallback
-                      src="https://images.unsplash.com/photo-1650172452637-8a1c183f2524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdXJ2ZWlsbGFuY2UlMjBjYW1lcmElMjBzZWN1cml0eSUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzU4Njk5NDEzfDA&ixlib=rb-4.1.0&q=80&w=1080"
-                      alt="Surveillance Demo"
+                    <video
+                      ref={videoRef}
+                      src="/video-violent-10s.mp4"
                       className="w-full h-full object-cover"
+                      loop
+                      muted
+                      playsInline
                     />
 
                     {/* Play Overlay */}

@@ -99,7 +99,7 @@ export default function BenefitsSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-[#00E5FF] to-[#FF2D92]">
+          <h2 className="text-4xl md:text-5xl py-2 font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-[#00E5FF] to-[#FF2D92]">
             Tại sao nên chọn giải pháp an ninh AI của chúng tôi
           </h2>
           <p className="text-xl text-white/70 max-w-3xl mx-auto">
@@ -229,35 +229,6 @@ export default function BenefitsSection() {
           viewport={{ once: true }}
           className="mt-16"
         >
-          <div className="glassmorphism rounded-3xl p-8">
-            <div className="text-center mb-8">
-              <h3 className="text-2xl font-bold text-white mb-4 font-['Orbitron']">
-                Được tin dùng bởi các tập đoàn hàng đầu
-              </h3>
-              <p className="text-white/70">
-                Hàng nghìn tổ chức trên toàn thế giới tin tưởng giải pháp an ninh AI của chúng tôi
-              </p>
-            </div>
-
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[#00E5FF] mb-2">1000+</div>
-                <div className="text-white/70 text-sm">Triển khai đang hoạt động</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[#0A84FF] mb-2">99.9%</div>
-                <div className="text-white/70 text-sm">Độ tin cậy thời gian hoạt động</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[#FF2D92] mb-2">50M+</div>
-                <div className="text-white/70 text-sm">Giờ giám sát</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[#FF3B30] mb-2">10K+</div>
-                <div className="text-white/70 text-sm">Mối đe dọa được ngăn chặn</div>
-              </div>
-            </div>
-          </div>
         </motion.div>
 
       </div>
